@@ -1,0 +1,118 @@
+{
+  "nav": {
+    "about": "The Village",
+    "accommodation": "Accommodation",
+    "activities": "Activities",
+    "gallery": "Gallery",
+    "booking": "Booking",
+    "location": "Location",
+    "contact": "Contact",
+    "bookNow": "Book Now"
+  },
+  "hero": {
+    "eyebrow": "Bou Zadjar, Algeria",
+    "title": "Village des Fourmis",
+    "subtitle": "Sculpted villas along the coastline, facing the Mediterranean",
+    "drag": "Drag to explore",
+    "scroll": "Scroll",
+    "cta": "Discover the village"
+  },
+  "about": {
+    "eyebrow": "Welcome",
+    "title": "Architecture shaped by the sea",
+    "body1": "On the hills of Bou Zadjar, Village des Fourmis lays out its white villas like sea-worn stones facing the horizon. Each façade, pierced with round porthole windows, frames the Mediterranean light from morning to dusk.",
+    "body2": "Here, organic architecture speaks with the sea wind, the palm trees, and the coastal limestone. A place built for slowing down, breathing, and watching the sea change color.",
+    "stat1Label": "Sea view",
+    "stat1Value": "180°",
+    "stat2Label": "Unique villas",
+    "stat2Value": "30+",
+    "stat3Label": "Mediterranean Sea",
+    "stat3Value": "1 min"
+  },
+  "accommodation": {
+    "eyebrow": "Accommodation",
+    "title": "Every villa, a unique shape",
+    "subtitle": "No two villas alike — each sculpted to frame a different angle of the bay.",
+    "items": {
+      "exterior": {
+        "name": "Villa Horizon",
+        "desc": "Sculpted façade with round portholes, private entrance and palm garden."
+      },
+      "hillside": {
+        "name": "Villa Colline",
+        "desc": "Set on the hillside, with open views over the village's white rooftops."
+      },
+      "seaview": {
+        "name": "Villa Panorama",
+        "desc": "Uninterrupted views over the bay of Bou Zadjar and its sunsets."
+      },
+      "garden": {
+        "name": "Villa Jardin",
+        "desc": "Surrounded by palm trees and shaded patios, close to the promenade."
+      }
+    },
+    "cta": "Check availability"
+  },
+  "activities": {
+    "eyebrow": "To experience",
+    "title": "Activities & Experiences",
+    "subtitle": "Between sea and dunes, a full season of experiences to build at your own pace.",
+    "items": {
+      "horseRiding": { "name": "Horse Riding", "desc": "Rides along the coastline at sunrise or sunset." },
+      "scubaDiving": { "name": "Scuba Diving", "desc": "Explore rocky seabeds and Mediterranean marine life." },
+      "swimming": { "name": "Swimming", "desc": "Calm, clear waters, direct access from the village." },
+      "quads": { "name": "Quads", "desc": "Quad-bike circuits along coastal trails and nearby dunes." },
+      "motorcycles": { "name": "Motorcycles", "desc": "Motorcycle excursions along the coast's scenic roads." },
+      "beach": { "name": "Beach Activities", "desc": "Volleyball, pétanque and lazing on Bou Zadjar's fine sand." },
+      "family": { "name": "Family Experiences", "desc": "Activities and spaces designed for all ages." },
+      "sunset": { "name": "Sunset Experiences", "desc": "Golden-hour moments facing the horizon, drinks and soft music." }
+    }
+  },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "title": "The village in pictures",
+    "subtitle": "A glimpse of the architecture, the villas, and the coastal light."
+  },
+  "booking": {
+    "eyebrow": "Booking",
+    "title": "Plan your stay",
+    "subtitle": "Send us your dates and we'll get back to you within 24 hours.",
+    "checkIn": "Check In",
+    "checkOut": "Check Out",
+    "adults": "Adults",
+    "children": "Children",
+    "accommodationType": "Accommodation Type",
+    "accommodationOptions": {
+      "horizon": "Villa Horizon",
+      "colline": "Villa Colline",
+      "panorama": "Villa Panorama",
+      "jardin": "Villa Jardin"
+    },
+    "fullName": "Full Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message (optional)",
+    "submit": "Send Request",
+    "success": "Thank you! Your request has been sent. Our team will contact you shortly."
+  },
+  "location": {
+    "eyebrow": "Location",
+    "title": "Find Us",
+    "subtitle": "On the coast of Bou Zadjar, minutes from the beaches and the village.",
+    "addressLabel": "Address",
+    "openInMaps": "Open in Maps"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Get in Touch",
+    "phoneLabel": "Phone",
+    "locationLabel": "Location",
+    "addressValue": "HR8X+P93, Bou Zadjar, Algeria"
+  },
+  "footer": {
+    "tagline": "Village des Fourmis — Bou Zadjar, Algeria",
+    "rights": "All rights reserved.",
+    "quickLinks": "Quick Links",
+    "followUs": "Follow Us"
+  }
+}
